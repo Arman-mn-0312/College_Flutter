@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'about.dart';
+import 'Layout.dart';
 import 'home_screen.dart';
-import "about.dart";
+import "Layout.dart";
 
 void main() {
   runApp(const MyApp());
@@ -34,7 +34,7 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
         useMaterial3: true,
       ),
-      home: layout(),
+      home: Layout(),
     );
   }
 }
