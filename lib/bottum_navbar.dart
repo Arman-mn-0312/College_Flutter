@@ -34,11 +34,11 @@ class _bottom_navbarState extends State<bottom_navbar> {
             ),
             BottomNavigationBarItem(
                 label: "Task",
-                icon: Icon(Icons.account_balance_rounded)
+                icon: Icon(Icons.task_alt)
             ),
             BottomNavigationBarItem(
                 label: "Profile",
-                icon: Icon(Icons.account_balance_rounded)
+                icon: Icon(Icons.person)
             ),
 
           ]
